@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YAHYA1</title>
+    
+    <link rel="icon" href="c:\Users\yahya\Downloads\logo2.icon.png">
+
+    <style>
+        /* متغيرات الألوان للوضع الفاتح والداكن */
+        :root {
+            --bg-color: #f4f7f6;
+            --text-color: #1a1a1a;
+            --card-bg: #ffffff;
+            --primary-color: #007aff;
+            --shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        [data-theme="dark"] {
+            --bg-color: #121212;
+            --text-color: #f0f0f0;
+            --card-bg: #1e1e1e;
+            --primary-color: #0a84ff;
+            --shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            line-height: 1.6;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* الهيدر */
+        header {
+            background-color: var(--card-bg);
+            box-shadow: var(--shadow);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            border-bottom: 1px solid rgba(128, 128, 128, 0.1);
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-color);
+            margin: 0 10px;
+            font-weight: 500;
+        }
+
+        #theme-toggle {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--text-color);
+        }
+
+        /* قسم البحث */
+        .hero {
+            text-align: center;
+            padding: 60px 0;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #888;
+        }
+
+        .hero input[type="search"] {
+            width: 50%;
+            padding: 15px;
+            font-size: 1rem;
+            border-radius: 50px;
+            border: 1px solid #ddd;
+            margin-top: 20px;
+            background-color: var(--card-bg);
+            color: var(--text-color);
+        }
+
+        /* شبكة البرامج */
+        .program-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            padding-bottom: 50px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            padding: 25px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            font-size: 1.4rem;
+        }
+
+        .btn-download {
+            display: inline-block;
+            text-decoration: none;
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 700;
+            margin-top: 15px;
+            transition: background-color 0.3s;
+        }
+
+        .btn-download:hover {
+            background-color: #005bb5;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            border-top: 1px solid #eee;
+            color: #aaa;
+        }
+
+        .header-container img {c:\Users\yahya\Downloads\logo2.icon.png
+            width: 100px; /* تم تصغير العرض هنا */
+            height: 100px; /* تم تصغير الارتفاع هنا */
+            margin-left: 100px; 
+        }
+
+        /* ... باقي تنسيق المكعب ... */
+    </style>
+    </head>
+    </style>
+    </head>
+<body>
+
+    <header>
+        <div class="header-container">
+    <img src="c:\Users\yahya\Downloads\logo2.icon.png" alt="Rubik's Cube Icon">
+
+</div>
+        <div class="container">
+            <div class="logo">يحيى مرزوك لتحميل المواقع لبرمجة السيارات</div>
+            <nav>
+                <a href="#">الرئيسية</a>
+                <a href="#">الأكثر تحميلاً</a>
+                <a href="#">الأمان</a>
+            </nav>
+            <button id="theme-toggle">🌙</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>أفضل برامج لتشخيص اعطال السيارات</h1>
+            <p>آمنة، سريعة، ومن الجيل الجديد  
+                للتواصل  عبر الواتساب 0661757731.</p>
+            <input type="search" placeholder="ابحث عن برنامجك...">
+        </section>
+
+        <section class="program-grid">
+            <div class="card">
+                <div class="card-icon">🚀</div>
+                <h3>برنامج katag</h3>
+                <p>الوصف:  يتم من خلاله برمجة عقول السيارات </p>
+                <a href="https://www.mediafire.com/file/f7ewvela13zqb02/k-tag_Setup_installation-version.rar/file" class="btn-download">تحميل</a>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🎨</div>
+                <h3>برنامج autodata</h3>
+                <p>الوصف: اداة لاستخراج مخططات السيارات الحديثة و القديمة.</p>
+                <a href="https://www.mediafire.com/file/epm7dvmar949c0y/Autodata_3.45.rar/file" class="btn-download">تحميل</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🔒</div>
+                <h3> برنامج kess 2.47</h3>
+                <p>الوصف: يتم من خلاله برمجة عقول السيارات و الشاحنات.</p>
+                <a href="https://www.mediafire.com/file/4oky81sxfgf4yjw/Ksuite_2.47.rar/file" class="btn-download">تحميل</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">📈</div>
+                <h3>برنامج autocom 2021 cars and truck</h3>
+                <p>الوصف: برنامج لتشخيص اعطال السيارات القديمة و الحديثة.</p>
+                <a href="https://www.mediafire.com/folder/qow6rptlwbmiw/Autocom_2021.11" class="btn-download">تحميل</a>
+            </div>
+            <div class="card">
+                <div class="card-icon">📈</div>
+                <h3>برنامج Renolink+1.99</h3>
+                <p>الوصف:  برنامج برمجة المفاتيح و تشخيص اعطال السيارات .</p>
+                <a href="https://www.mediafire.com/folder/78eh1d4n1p8m5/Renolink+1.99+Badre+++activation" class="btn-download">تحميل</a>
+            </div>
+            <div class="card">
+                <div class="card-icon">📈</div>
+                <h3>برنامج CAT ET 2019A BY UNLOCKTEC </h3>
+                <p>الوصف: برنامج لتشخيص اعطال الشاحنات و الرافعات الشوكية .</p>
+                <a href="https://www.mediafire.com/folder/vabc4e4ysglh9/CAT+ET+2019A+BY+UNLOCKTEC" class="btn-download">تحميل</a>
+            </div>
+            <div class="card">
+                <div class="card-icon">📈</div>
+                <h3>برنامج xprog_box_setup_5_3_6 </h3>
+                <p>الوصف: برنامج برمجة مفاتيح السيارات .</p>
+                <a href="https://www.mediafire.com/file/ktiwe7ip03xx7p0/xprog_box_setup_5_3_6.zip/file" class="btn-download">تحميل</a>
+            </div>
+            <div style="text-align: center; margin: 30px 0;">
+            <p>**مكان ظهور إعلان Google AdSense هنا**</p> 
+            
+            </div>
+
+        <section class="program-grid">
+            </section>
+    </main>
+
+    <footer>
+        <p>&copy;  يحيى مرزوك | جميع الحقوق محفوظة اخر تحديث 16/11/2025.</p>
+    </footer>
+
+    <script>
+        // انتظار تحميل الصفحة بالكامل
+        document.addEventListener('DOMContentLoaded', () => {
+
+            const themeToggle = document.getElementById('theme-toggle');
+            const body = document.body;
+
+            // التحقق من الوضع المحفوظ في المتصفح (إن وجد)
+            if (localStorage.getItem('theme') === 'dark') {
+                body.setAttribute('data-theme', 'dark');
+                themeToggle.textContent = '☀️'; // تغيير الأيقونة للشمس
+            }
+
+            // عند الضغط على زر تغيير الثيم
+            themeToggle.addEventListener('click', () => {
+                if (body.getAttribute('data-theme') === 'dark') {
+                    // التحويل للوضع الفاتح
+                    body.removeAttribute('data-theme');
+                    themeToggle.textContent = '🌙';
+                    localStorage.removeItem('theme');
+                } else {
+                    // التحويل للوضع المظلم
+                    body.setAttribute('data-theme', 'dark');
+                    themeToggle.textContent = '☀️';
+                    localStorage.setItem('theme', 'dark');
+                }
+            });
+
+        });
+        <footer>
+    <p>&copy;  يحيى مرزوك | جميع الحقوق محفوظة اخر تحديث 16/11/2025.</p>
+</footer>
+    </script>
+    </body>
+</html>
